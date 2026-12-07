@@ -463,7 +463,7 @@
         }
       ],
       "field": {
-        "bits": 283,
+        "bits": 383,
         "p": "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff45",
         "type": "Prime"
       },
